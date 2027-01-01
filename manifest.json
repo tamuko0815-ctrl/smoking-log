@@ -1,0 +1,11 @@
+{
+  "name": "喫煙記録",
+  "short_name": "喫煙記録",
+  "description": "毎日の喫煙本数と費用を記録するアプリ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f5",
+  "theme_color": "#527e70"
+}
